@@ -1,5 +1,5 @@
-ver=1.56
-file=PMCut_1.56.zip
-sha256=82fda6c616acfb87276b675ecaba911b8214523c9e7f858f4469877afb37e590
-notes=Клонирование заполняет лист вправо и вверх. Метки гильотины: без выделения кнопка предлагает удалить метки.
-sig=1e844f331d54bdb64f354265e181b0d1eb441df8b08e5f0849c4ee9013462a8c
+ver=1.61
+file=PMCut_1.61.zip
+sha256=9e512c83ed5de8b3194faf81fda9fa0c1de3807067039946bbc7cc5f2b768f36
+notes=Лицензия: подпись сервера RSA, секретного ключа в плагине нет. Окно скругления с макетом, интерфейс RU/RO и справка, метки ближе к краю листа.
+sig2=Bq632V2rmbCMJ/TZPHqzh4CTrsq2JeS+ZRrmCjfhpWNMXHXB78A1nUyxbJu/vK70is5tstZ2wKh6vpFQEv0477TTRK91iZtmMgoORjBfpb0suGAkaZt/5ykON6uUcpYBs0RJQKXU2PfY1A5jipGgsYQUPyD13TBT+CwywIQ5qBqA1Rk8LlULtJ0UD29qh3zRLdAc94MYCuPaWfDEbhayfledbcWmnFftLttMuDt+SYjDfVUpjgoG//McE6NjYgycCTzktu1SI21HEnFqgcqRiqDifgM7ZcRgI1OZzAOtTMhZ0b6eYh9+hn5TyEjxXVu60/FnK7xQJce84+N7yHTcxw==
