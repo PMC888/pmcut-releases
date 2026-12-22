@@ -1,5 +1,5 @@
-ver=1.69
-file=PMCut_1.69.zip
-sha256=3f9723b23f0971b25e074e760f2ddcf157d703df71af6bd3159d0e07fdfd013e
-notes=Фото в текст: фото двигается мышкой внутри букв, видно только то, что в буквах. Окно настроек с выбором цветов, перетаскивание фото на текст (1.63-1.68). Ручной ввод яркости/контраста (1.62).
-sig2=EbZbJUsUFAloB82GlrpQwc7hIVSv99kPFYVbuuhQESOBht++Ye+4znV9X4fq3hK57Le949T2N1bULnHopGeUxpiqFMdDR3uHfxOj0ejwU7MtvD//zSq2MpcuSVpZSVGKTfUPITdzwT8G5Yb4p6nIIOp6PlDMTyRAvVNb4qZxe8kPQiAxEtW0Yml+K5od4nCzqVh4nuJ8DEBBC8SbHh3vEo5rzA37tUAp1ZYUadB5KXjy5EsT6r7TjTNyvOGFPLGDWm1wN47f03No3dElh5529pR3Tb2kgeJ7mOMzqFP9EBa/sddTuZbzui7rCBALDMWMttsxiJuP2mvQn+yyDs7Q2g==
+ver=1.70
+file=PMCut_1.70.zip
+sha256=fa16b45fc67e54b1e6ed0309f6228debecb2cb658c623c1eb1e2b11de81f7745
+notes=Фото в текст: после создания надпись можно тащить мышкой - двигается только фото внутри букв, за угол - масштаб; щелчок мимо - надпись снова двигается целиком. Окно настроек с цветами, перетаскивание фото на текст (1.63-1.69).
+sig2=u9VKdh7U9BODIvW3iWuhOAtU0wH+H+ywxcSaz/0eEYvtpqQ0dURpmPgyVGvwHoBjhgcUHeNAryZwABWNpJVu7jzP+ltd4eKxOLZ0dXq7Shx4v9l+IGrvYGo6Mbl8gOzw5rsol53BYGCWq1Q0Yg79z/4wLZvsdwN+Q42mtSG5Bv1WpMWhBWcMa1rTwEv//qbtnxf74MGtb48XWoJE/wgJtWk09I2yCuwXWAuRilysbSNIStpA1iYOmMfmmjhPXIngyCDFNm4tkM4Z+X/mvuiFJ227x9Y6L7yG1DSXjevvjjni2kkGTiIkzhUMTBuyLOa6m7jmwLnYc9xQjbjCR2Govg==
