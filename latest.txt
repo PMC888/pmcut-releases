@@ -1,5 +1,5 @@
-ver=1.68
-file=PMCut_1.68.zip
-sha256=7dbee49c2c5cb14fa7e72caf4f2b5179785dfb0992ae263c9f2cc2ef75eb604b
-notes=Фото в текст: фото внутри букв двигается мышкой (сразу после создания и повторным нажатием кнопки на надписи). Окно настроек с выбором цветов, перетаскивание фото на текст (1.63-1.67). Ручной ввод яркости/контраста (1.62).
-sig2=e3mTUtYntbmYep6eTzzn8uU6EPYWodzrGprYp3Vwd4OY4VDf2NFpY4ahq38piRtHL3d8GIqvHfabWvNJZ/HR5YTN3pFmHCW3/9aHW3t5nf0odx+UFlpUmVjbwdx5zuI4mnROEl1LAvQ+oVix9RXzQ9xTZl9vkW/O1FtS0WSNxSdd0zUopuv1ZTELg9+OmTmCEwKOSb8SCtd141gQtKfs3eiYSWWOhf52EDTsFt5Z5vw3zhfH/KxyQEwY1AqMHKw4xGWFtaZYUbqftUZtDSk078eLOzEOPyQdi3qys3RA/JlilxlgIu1lW6wwOy5HTXcKsue2tc0GQ9OgzvMC8UvAhw==
+ver=1.69
+file=PMCut_1.69.zip
+sha256=3f9723b23f0971b25e074e760f2ddcf157d703df71af6bd3159d0e07fdfd013e
+notes=Фото в текст: фото двигается мышкой внутри букв, видно только то, что в буквах. Окно настроек с выбором цветов, перетаскивание фото на текст (1.63-1.68). Ручной ввод яркости/контраста (1.62).
+sig2=EbZbJUsUFAloB82GlrpQwc7hIVSv99kPFYVbuuhQESOBht++Ye+4znV9X4fq3hK57Le949T2N1bULnHopGeUxpiqFMdDR3uHfxOj0ejwU7MtvD//zSq2MpcuSVpZSVGKTfUPITdzwT8G5Yb4p6nIIOp6PlDMTyRAvVNb4qZxe8kPQiAxEtW0Yml+K5od4nCzqVh4nuJ8DEBBC8SbHh3vEo5rzA37tUAp1ZYUadB5KXjy5EsT6r7TjTNyvOGFPLGDWm1wN47f03No3dElh5529pR3Tb2kgeJ7mOMzqFP9EBa/sddTuZbzui7rCBALDMWMttsxiJuP2mvQn+yyDs7Q2g==
