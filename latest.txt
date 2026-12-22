@@ -1,5 +1,5 @@
-ver=1.61
-file=PMCut_1.61.zip
-sha256=9e512c83ed5de8b3194faf81fda9fa0c1de3807067039946bbc7cc5f2b768f36
-notes=Лицензия: подпись сервера RSA, секретного ключа в плагине нет. Окно скругления с макетом, интерфейс RU/RO и справка, метки ближе к краю листа.
-sig2=Bq632V2rmbCMJ/TZPHqzh4CTrsq2JeS+ZRrmCjfhpWNMXHXB78A1nUyxbJu/vK70is5tstZ2wKh6vpFQEv0477TTRK91iZtmMgoORjBfpb0suGAkaZt/5ykON6uUcpYBs0RJQKXU2PfY1A5jipGgsYQUPyD13TBT+CwywIQ5qBqA1Rk8LlULtJ0UD29qh3zRLdAc94MYCuPaWfDEbhayfledbcWmnFftLttMuDt+SYjDfVUpjgoG//McE6NjYgycCTzktu1SI21HEnFqgcqRiqDifgM7ZcRgI1OZzAOtTMhZ0b6eYh9+hn5TyEjxXVu60/FnK7xQJce84+N7yHTcxw==
+ver=1.67
+file=PMCut_1.67.zip
+sha256=bca1ce1389258a4fa8b5289794cdc94823b8299eccb3c0d0828fdaf48ee3d44a
+notes=Окно «Фото в текст»: фото внутри букв, обводка и фон любого цвета, перетаскивание фото мышкой на текст (1.63-1.67). Ручной ввод яркости/контраста/насыщенности (1.62). Клоны заполняются вверх и вправо, удаление меток гильотины (1.56).
+sig2=I/mWqz7tbPPsq9Gi280J3eBp4/ysUtJnd7kVzRtjGeS7pmkPaRfOKki39yMBpUv2/59vTvLK4CaNDIfwtq73KUgCKdZUDyNU6HqhWXEwN0d7KeoLJL8PtT+I5uoEvDWwiQYpS7m9IptNE9Ky7dv9OWrvGwDUssKY6c8sGoQ+FMhloe1iIr8WuzOU0JttjPmnvCHQuHvcVCTpkklj9RV62xAnOgs4wgkO4lnupOpVaZOAZDT8ju6RBJ7hZ9EA1d1uub/8InF5qI6Py48ren8hJwLrl52T5OQAsax2hirEIbX6LYhT/GPdcjdto8OqmUaMiVzhzYEVK80QKTXtUSb9hg==
