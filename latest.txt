@@ -1,5 +1,5 @@
-ver=1.72
-file=PMCut_1.72.zip
-sha256=c425f2188eaa55cf6f1814a848ad15a88cf05d9d255d54c41bb26b910f8c5d8a
-notes=Фото в текст: окно «Двигать фото» - тащите мышкой по площадке, фото двигается в буквах сразу; ползунок размера, «По центру», стрелки. Окно настроек с цветами, перетаскивание фото на текст (1.63-1.71).
-sig2=NfZrVU6V9uO41CxT7ykXqpZoexDTVQqFtWhV6EMCLwIAEWhIQuswHU+xwKnQVxoZVyNumoucE5n/R249EcKUjdvJV/Z4aKMXC9aHZlHogXhVWi5habcbqfopsALp5Csuyd9YOvI3UFenVCHRfi3b02UsExVbVgVEP9PmnbGyMm6Vg9U5ZCd+iyqVRMccvOptYgfz3Bn0w1bmkIHe718ZwLTygfylDaB4eydXpbH5+LrO8csTVK8+4Jgux8AwLq69suJxQqJtUQjYLStoR3XAXj6s9SyUP7FsyAT/f/PD62mZi/TOwNLFfDoqHzniasqBAOAmRghnSoTiX8BSNpp5vA==
+ver=1.73
+file=PMCut_1.73.zip
+sha256=58812c93209031751932ac8103f1227a73a0c0f81010a847b3267f53d72d29f9
+notes=Фото в текст: ползунок «Поворот» - фото внутри букв поворачивается на любой угол; окно «Двигать фото» с живым перемещением и размером (1.72). Окно настроек с цветами, перетаскивание фото на текст (1.63-1.71).
+sig2=XqQD0uhd6p5zkTSo5Fg60Zl1lBxRb5r8a88SrhRxGxI5YKjNf4wdrgnlHJsl8vNpBJQTSP80UB0orZ01N/HUocorSXNnRfchCd18y5fjt+IZlZqE7SzRj3TY19BXkIESayIMXwkmFYVD+5hS3yZX21cQcQsxmG6ImVBqEJ11cBy8lX1iJfMP+uLN/v6ucLqfTKYg0od/ucnpTXi5pPsPI3BHGfHyoTNBy8ZH/0djPKNUYzFYTLs7lugxnjJ/C85UU/O/oONQ647SRrBueKRjPKAKTpe3K4P2kFwQ3htWu/jKhVS5vT/xGvgyrAE2u0aFSNy+ByuQLE9J02DRdpp9Pg==
