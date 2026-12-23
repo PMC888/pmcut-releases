@@ -1,5 +1,5 @@
-ver=1.73
-file=PMCut_1.73.zip
-sha256=58812c93209031751932ac8103f1227a73a0c0f81010a847b3267f53d72d29f9
-notes=Фото в текст: ползунок «Поворот» - фото внутри букв поворачивается на любой угол; окно «Двигать фото» с живым перемещением и размером (1.72). Окно настроек с цветами, перетаскивание фото на текст (1.63-1.71).
-sig2=XqQD0uhd6p5zkTSo5Fg60Zl1lBxRb5r8a88SrhRxGxI5YKjNf4wdrgnlHJsl8vNpBJQTSP80UB0orZ01N/HUocorSXNnRfchCd18y5fjt+IZlZqE7SzRj3TY19BXkIESayIMXwkmFYVD+5hS3yZX21cQcQsxmG6ImVBqEJ11cBy8lX1iJfMP+uLN/v6ucLqfTKYg0od/ucnpTXi5pPsPI3BHGfHyoTNBy8ZH/0djPKNUYzFYTLs7lugxnjJ/C85UU/O/oONQ647SRrBueKRjPKAKTpe3K4P2kFwQ3htWu/jKhVS5vT/xGvgyrAE2u0aFSNy+ByuQLE9J02DRdpp9Pg==
+ver=1.74
+file=PMCut_1.74.zip
+sha256=51d7f619a24e5332704cd37ce841f1060608f3543558345c14be717a0b8aa1e9
+notes=Фото в текст: в окне «Двигать фото» размер и угол поворота можно ввести числом (Enter). Ползунок «Поворот» (1.73), живое перемещение и размер (1.72).
+sig2=BrGL8EELGn1B1+eSLV27zx+vWnZPdWvAcKy2sXOrLR2bFFvtuOG0axNaJAPn4XpmkREJd89i+Rn0A87AQQpU5uotIthwME7JH6cGZC1ysUojC10fvCPtYhKw/y8ox29v925SExvrq8CzpmsLnhv+Zm0SPTxF8Bn1oZJ3UsMKrzL/eAAtjESfbKhB1BwXOp48vGecfXQhtZmZD90oSbcAClj1o8vd0VWPGc3kfmj8ZVE0Y25X4kQqe5jXFHzSLUNoLo6UvbQ1taVAGy3oLIbSktwSDp2ZEcyOhKQEU8y9FvA7Ft/HBaOwRk1am2JGb7mRTUbDMJW/D8vXKYv26uJWJA==
