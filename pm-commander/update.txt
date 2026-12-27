@@ -1,6 +1,6 @@
 app=PMCommander
-version=1.5.2
-file=PMCommander-1.5.2.exe
-sha256=abc226fa2fb78fcedc0030a80e09a6a05a436c3e5d5161772e817d8251605465
-notes_ru=Список пользователей при входе, запоминается последний; галочка «Запомнить пароль»
-notes_ro=Lista utilizatorilor la intrare, se memorează ultimul; bifa «Memorează parola»
+version=1.5.3
+file=PMCommander-1.5.3.exe
+sha256=9163dfc77c720bbf1f30744a42b580c1fba9977cbd245777591332fca702b540
+notes_ru=FTP: поле «Удалённый каталог»
+notes_ro=FTP: câmpul «Dosar pe server»
