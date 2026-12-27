@@ -1,6 +1,6 @@
 app=PMCommander
-version=1.5.1
-file=PMCommander-1.5.1.exe
-sha256=e1e06797f04607699330a0191a2771537b30fc6a1732e15cde6aef61b0d364cb
-notes_ru=Ctrl+A выделить всё, Esc снять выделение; FTP/MikroTik: адрес с портом
-notes_ro=Ctrl+A selectează tot, Esc anulează; adresa FTP/MikroTik cu port
+version=1.5.2
+file=PMCommander-1.5.2.exe
+sha256=abc226fa2fb78fcedc0030a80e09a6a05a436c3e5d5161772e817d8251605465
+notes_ru=Список пользователей при входе, запоминается последний; галочка «Запомнить пароль»
+notes_ro=Lista utilizatorilor la intrare, se memorează ultimul; bifa «Memorează parola»
