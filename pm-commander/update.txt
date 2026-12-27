@@ -1,6 +1,6 @@
 app=PMCommander
-version=1.6.0
-file=PMCommander-1.6.0.exe
-sha256=800ef7101607b447509d13633800a4cf458456da6545c29a2f9ca3f7b2967d01
-notes_ru=Папки для пользователя (только чтение); браузер на Server 2003
-notes_ro=Dosare pentru utilizator (numai citire); navigator pe Server 2003
+version=1.6.1
+file=PMCommander-1.6.1.exe
+sha256=fc44b43f362a673625db82681923613e4945bd5f3256dbc26f56d869720847ed
+notes_ru=Папку пользователя можно вписать вручную
+notes_ro=Dosarul utilizatorului se poate scrie manual
