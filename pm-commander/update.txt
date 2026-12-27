@@ -1,6 +1,6 @@
 app=PMCommander
-version=1.5.5
-file=PMCommander-1.5.5.exe
-sha256=75c166f4b5c32453bcb5919e3d72058214307bd9d56f51f3e10585c2278cca8e
-notes_ru=Браузер на Server 2003: исправление пустого окна; настройка «в отдельном окне»
-notes_ro=Navigatorul pe Server 2003: corectare fereastră goală; opțiunea «fereastră separată»
+version=1.5.6
+file=PMCommander-1.5.6.exe
+sha256=d145b4453b5c84a654ec372ee92d693ad85c1225e60cfdd1247cd066209a1d95
+notes_ru=Server 2003: браузер открывается отдельным окном
+notes_ro=Server 2003: navigatorul se deschide în fereastră separată
