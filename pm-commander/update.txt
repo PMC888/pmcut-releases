@@ -1,6 +1,6 @@
 app=PMCommander
-version=1.5.0
-file=PMCommander-1.5.0.exe
-sha256=e83d6fed630fa1fb36cabec6c92cdce7c7001eed8454355e29184bcba571141b
-notes_ru=Вкладки, сортировка со стрелкой, список и эскизы, архиватор ZIP/RAR/7z, запоминание настроек
-notes_ro=File, sortare, listă și miniaturi, arhivator ZIP/RAR/7z, memorarea setărilor
+version=1.5.1
+file=PMCommander-1.5.1.exe
+sha256=e1e06797f04607699330a0191a2771537b30fc6a1732e15cde6aef61b0d364cb
+notes_ru=Ctrl+A выделить всё, Esc снять выделение; FTP/MikroTik: адрес с портом
+notes_ro=Ctrl+A selectează tot, Esc anulează; adresa FTP/MikroTik cu port
