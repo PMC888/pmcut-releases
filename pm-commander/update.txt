@@ -1,6 +1,6 @@
 app=PMCommander
-version=1.5.3
-file=PMCommander-1.5.3.exe
-sha256=9163dfc77c720bbf1f30744a42b580c1fba9977cbd245777591332fca702b540
-notes_ru=FTP: поле «Удалённый каталог»
-notes_ro=FTP: câmpul «Dosar pe server»
+version=1.5.4
+file=PMCommander-1.5.4.exe
+sha256=c3a10308b69ebd506cc3b7a44fb31bb8d5abf3f0317914418411a7091593cfba
+notes_ru=Файлы открываются в своих программах, в том числе с FTP и из архивов
+notes_ro=Fișierele se deschid în programele lor, inclusiv de pe FTP și din arhive
