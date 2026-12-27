@@ -1,6 +1,6 @@
 app=PMCommander
-version=1.5.6
-file=PMCommander-1.5.6.exe
-sha256=d145b4453b5c84a654ec372ee92d693ad85c1225e60cfdd1247cd066209a1d95
-notes_ru=Server 2003: браузер открывается отдельным окном
-notes_ro=Server 2003: navigatorul se deschide în fereastră separată
+version=1.6.0
+file=PMCommander-1.6.0.exe
+sha256=800ef7101607b447509d13633800a4cf458456da6545c29a2f9ca3f7b2967d01
+notes_ru=Папки для пользователя (только чтение); браузер на Server 2003
+notes_ro=Dosare pentru utilizator (numai citire); navigator pe Server 2003
