@@ -1,6 +1,6 @@
 app=PMCommander
-version=1.4.0
-file=PMCommander-1.4.0.exe
-sha256=bb740fc3f328f4b788f28289dc86ef809442611e0fcca61f8ae9c4eb9a92a839
-notes_ru=Результаты поиска в панель. Замена многих файлов одним.
-notes_ro=Rezultatele căutării în panou. Înlocuirea mai multor fișiere cu unul.
+version=1.5.0
+file=PMCommander-1.5.0.exe
+sha256=e83d6fed630fa1fb36cabec6c92cdce7c7001eed8454355e29184bcba571141b
+notes_ru=Вкладки, сортировка со стрелкой, список и эскизы, архиватор ZIP/RAR/7z, запоминание настроек
+notes_ro=File, sortare, listă și miniaturi, arhivator ZIP/RAR/7z, memorarea setărilor
