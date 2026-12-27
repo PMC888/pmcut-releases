@@ -1,6 +1,6 @@
 app=PMCommander
-version=1.6.1
-file=PMCommander-1.6.1.exe
-sha256=fc44b43f362a673625db82681923613e4945bd5f3256dbc26f56d869720847ed
-notes_ru=Папку пользователя можно вписать вручную
-notes_ro=Dosarul utilizatorului se poate scrie manual
+version=1.6.2
+file=PMCommander-1.6.2.exe
+sha256=e3f8febc9047f96292138037ee211a16d5cb425b7c18aa82292256b8265ce36f
+notes_ru=Ограничение по папкам применяется сразу и видно в заголовке
+notes_ro=Limitarea pe dosare se aplică imediat și se vede în titlu
