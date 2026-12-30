@@ -1,6 +1,6 @@
 app=PMCommander
-version=1.6.2
-file=PMCommander-1.6.2.exe
-sha256=e3f8febc9047f96292138037ee211a16d5cb425b7c18aa82292256b8265ce36f
-notes_ru=Ограничение по папкам применяется сразу и видно в заголовке
-notes_ro=Limitarea pe dosare se aplică imediat și se vede în titlu
+version=1.6.3
+file=PMCommander-1.6.3.exe
+sha256=81a0a1928ea46a5f6a1587865a02c1c8b430734e1ec6d267927267bcef0ccf53
+notes_ru=Двойной щелчок выделяет весь путь; архивы открываются быстрее
+notes_ro=Dublu clic selectează toată calea; arhivele se deschid mai repede
