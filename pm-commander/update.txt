@@ -1,6 +1,6 @@
 app=PMCommander
-version=1.6.3
-file=PMCommander-1.6.3.exe
-sha256=81a0a1928ea46a5f6a1587865a02c1c8b430734e1ec6d267927267bcef0ccf53
-notes_ru=Двойной щелчок выделяет весь путь; архивы открываются быстрее
-notes_ro=Dublu clic selectează toată calea; arhivele se deschid mai repede
+version=1.6.4
+file=PMCommander-1.6.4.exe
+sha256=a8033ee2da92916ee923d8e7e6c3337e85cf1999dd1b4764971ff75d2ddd480f
+notes_ru=У ярлыков и программ свои значки
+notes_ro=Comenzile rapide și programele au pictogramele proprii
