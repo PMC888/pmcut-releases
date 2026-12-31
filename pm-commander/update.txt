@@ -1,6 +1,6 @@
 app=PMCommander
-version=1.6.4
-file=PMCommander-1.6.4.exe
-sha256=a8033ee2da92916ee923d8e7e6c3337e85cf1999dd1b4764971ff75d2ddd480f
-notes_ru=У ярлыков и программ свои значки
-notes_ro=Comenzile rapide și programele au pictogramele proprii
+version=1.6.5
+file=PMCommander-1.6.5.exe
+sha256=33ad891edc5be16aeea1947406c4398f54055ce1d91e40817f21238b2710f762
+notes_ru=Выделение адреса видно; кнопка диска открывает папку соседней панели
+notes_ro=Selecția adresei se vede; butonul discului deschide dosarul panoului vecin
