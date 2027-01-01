@@ -1,6 +1,6 @@
 app=PMCommander
-version=1.7.0
-file=PMCommander-1.7.0.exe
-sha256=c6ff6880de2d7f17e29a97a162193f434f9e36484035edd5788f74d7e5fa83f1
-notes_ru=Новый поиск файлов: кнопка «Поиск» над панелью
-notes_ro=Căutare nouă de fișiere: butonul «Căutare» deasupra panoului
+version=1.7.1
+file=PMCommander-1.7.1.exe
+sha256=f3a6b1e518597b6b0ba6a9a0fc47b96cc75f49542fcf185e3e0399594ee30561
+notes_ru=При замене файлов видны размер и дата обоих файлов
+notes_ro=La înlocuirea fișierelor se văd mărimea și data ambelor fișiere
