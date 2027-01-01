@@ -1,6 +1,6 @@
 app=PMCommander
-version=1.6.6
-file=PMCommander-1.6.6.exe
-sha256=1a87907b7eed687d5e842f25b39fe8d4263fae9fef6b5013572dc85ef5dff7f7
-notes_ru=Выделение с Ctrl и Shift, меню «Вид» правой кнопкой, колёсико в панели под курсором
-notes_ro=Selectare cu Ctrl și Shift, meniul Afișare cu butonul drept, rotița în panoul de sub cursor
+version=1.6.7
+file=PMCommander-1.6.7.exe
+sha256=80085f5cd56edca9df21f035ed29fcc797d3863972e00fe0fc71bd3199b4c4f9
+notes_ru=Строка «Имя, Тип, Размер, Дата» с сортировкой во всех видах
+notes_ro=Rândul «Nume, Tip, Mărime, Data» cu sortare în toate modurile
