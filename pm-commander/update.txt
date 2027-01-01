@@ -1,6 +1,6 @@
 app=PMCommander
-version=1.6.5
-file=PMCommander-1.6.5.exe
-sha256=33ad891edc5be16aeea1947406c4398f54055ce1d91e40817f21238b2710f762
-notes_ru=Выделение адреса видно; кнопка диска открывает папку соседней панели
-notes_ro=Selecția adresei se vede; butonul discului deschide dosarul panoului vecin
+version=1.6.6
+file=PMCommander-1.6.6.exe
+sha256=1a87907b7eed687d5e842f25b39fe8d4263fae9fef6b5013572dc85ef5dff7f7
+notes_ru=Выделение с Ctrl и Shift, меню «Вид» правой кнопкой, колёсико в панели под курсором
+notes_ro=Selectare cu Ctrl și Shift, meniul Afișare cu butonul drept, rotița în panoul de sub cursor
