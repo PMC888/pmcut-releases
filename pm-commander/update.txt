@@ -1,6 +1,6 @@
 app=PMCommander
-version=1.6.7
-file=PMCommander-1.6.7.exe
-sha256=80085f5cd56edca9df21f035ed29fcc797d3863972e00fe0fc71bd3199b4c4f9
-notes_ru=Строка «Имя, Тип, Размер, Дата» с сортировкой во всех видах
-notes_ro=Rândul «Nume, Tip, Mărime, Data» cu sortare în toate modurile
+version=1.6.8
+file=PMCommander-1.6.8.exe
+sha256=7cd0ddf37db39f20c6372cfa3c3530dcefade255dcf7810fc23cdf61ef5c9ac0
+notes_ru=«Переименовать» в меню по правой кнопке
+notes_ro=«Redenumire» în meniul de la butonul drept
