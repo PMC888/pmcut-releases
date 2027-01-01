@@ -1,6 +1,6 @@
 app=PMCommander
-version=1.6.8
-file=PMCommander-1.6.8.exe
-sha256=7cd0ddf37db39f20c6372cfa3c3530dcefade255dcf7810fc23cdf61ef5c9ac0
-notes_ru=«Переименовать» в меню по правой кнопке
-notes_ro=«Redenumire» în meniul de la butonul drept
+version=1.6.9
+file=PMCommander-1.6.9.exe
+sha256=57a8ee25604e44b2107d667c5499f68378b237f70e6f8b1a452392ef56847d78
+notes_ru=Меню по правой кнопке в редакторе: копировать, вставить и другое
+notes_ro=Meniu la butonul drept în editor: copiere, lipire și altele
