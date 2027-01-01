@@ -1,6 +1,6 @@
 app=PMCommander
-version=1.6.9
-file=PMCommander-1.6.9.exe
-sha256=57a8ee25604e44b2107d667c5499f68378b237f70e6f8b1a452392ef56847d78
-notes_ru=Меню по правой кнопке в редакторе: копировать, вставить и другое
-notes_ro=Meniu la butonul drept în editor: copiere, lipire și altele
+version=1.7.0
+file=PMCommander-1.7.0.exe
+sha256=c6ff6880de2d7f17e29a97a162193f434f9e36484035edd5788f74d7e5fa83f1
+notes_ru=Новый поиск файлов: кнопка «Поиск» над панелью
+notes_ro=Căutare nouă de fișiere: butonul «Căutare» deasupra panoului
